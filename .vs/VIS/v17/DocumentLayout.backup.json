@@ -1,0 +1,227 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Plugin_Revit_C#\\VIS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|c:\\plugin_revit_c#\\vis\\vis\\newplugin\\newplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|solutionrelative:vis\\newplugin\\newplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|c:\\plugin_revit_c#\\vis\\vis\\test_pipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|solutionrelative:vis\\test_pipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|C:\\Plugin_Revit_C#\\VIS\\vis\\newplugin\\view_categories.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|solutionrelative:vis\\newplugin\\view_categories.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|C:\\Plugin_Revit_C#\\VIS\\vis\\newplugin\\view_classifiers.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|solutionrelative:vis\\newplugin\\view_classifiers.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|C:\\Plugin_Revit_C#\\VIS\\vis\\newplugin\\mainview_specs.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|solutionrelative:vis\\newplugin\\mainview_specs.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|C:\\Plugin_Revit_C#\\VIS\\vis\\newplugin\\mainview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|solutionrelative:vis\\newplugin\\mainview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|C:\\Plugin_Revit_C#\\VIS\\vis\\newplugin\\mainview_specs.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|solutionrelative:vis\\newplugin\\mainview_specs.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|C:\\Plugin_Revit_C#\\VIS\\vis\\newplugin\\mainview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|solutionrelative:vis\\newplugin\\mainview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|C:\\Plugin_Revit_C#\\VIS\\vis\\newplugin\\view_categories.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|solutionrelative:vis\\newplugin\\view_categories.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|C:\\Plugin_Revit_C#\\VIS\\vis\\newplugin\\groupsheets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|solutionrelative:vis\\newplugin\\groupsheets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|C:\\Plugin_Revit_C#\\VIS\\vis\\newplugin\\view_parametersgroup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|solutionrelative:vis\\newplugin\\view_parametersgroup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|C:\\Plugin_Revit_C#\\VIS\\vis\\newplugin\\view_classifiers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|solutionrelative:vis\\newplugin\\view_classifiers.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|C:\\Plugin_Revit_C#\\VIS\\vis\\newplugin\\view_parametersgroup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE9F2CFC-3C34-47FE-97BD-07E9DBBCC09E}|VIS\\VIS.csproj|solutionrelative:vis\\newplugin\\view_parametersgroup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 236,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Test_pipe.cs",
+              "DocumentMoniker": "C:\\Plugin_Revit_C#\\VIS\\VIS\\Test_pipe.cs",
+              "RelativeDocumentMoniker": "VIS\\Test_pipe.cs",
+              "ToolTip": "C:\\Plugin_Revit_C#\\VIS\\VIS\\Test_pipe.cs",
+              "RelativeToolTip": "VIS\\Test_pipe.cs",
+              "ViewState": "AgIAALwHAAAAAAAAAAAmwMwHAABvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T16:30:50.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainView_Specs.xaml.cs",
+              "DocumentMoniker": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\MainView_Specs.xaml.cs",
+              "RelativeDocumentMoniker": "VIS\\NewPlugin\\MainView_Specs.xaml.cs",
+              "ToolTip": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\MainView_Specs.xaml.cs",
+              "RelativeToolTip": "VIS\\NewPlugin\\MainView_Specs.xaml.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAkwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T09:42:05.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainView_Specs.xaml",
+              "DocumentMoniker": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\MainView_Specs.xaml",
+              "RelativeDocumentMoniker": "VIS\\NewPlugin\\MainView_Specs.xaml",
+              "ToolTip": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\MainView_Specs.xaml",
+              "RelativeToolTip": "VIS\\NewPlugin\\MainView_Specs.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-25T09:40:44.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainView.xaml.cs",
+              "DocumentMoniker": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\MainView.xaml.cs",
+              "RelativeDocumentMoniker": "VIS\\NewPlugin\\MainView.xaml.cs",
+              "ToolTip": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\MainView.xaml.cs",
+              "RelativeToolTip": "VIS\\NewPlugin\\MainView.xaml.cs",
+              "ViewState": "AgIAAJQAAAAAAAAAAAAYwNAAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T08:21:33.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "View_Classifiers.xaml.cs",
+              "DocumentMoniker": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\View_Classifiers.xaml.cs",
+              "RelativeDocumentMoniker": "VIS\\NewPlugin\\View_Classifiers.xaml.cs",
+              "ToolTip": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\View_Classifiers.xaml.cs",
+              "RelativeToolTip": "VIS\\NewPlugin\\View_Classifiers.xaml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAywDsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T07:49:15.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "View_Classifiers.xaml",
+              "DocumentMoniker": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\View_Classifiers.xaml",
+              "RelativeDocumentMoniker": "VIS\\NewPlugin\\View_Classifiers.xaml",
+              "ToolTip": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\View_Classifiers.xaml",
+              "RelativeToolTip": "VIS\\NewPlugin\\View_Classifiers.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-22T07:32:43.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "View_Categories.xaml",
+              "DocumentMoniker": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\View_Categories.xaml",
+              "RelativeDocumentMoniker": "VIS\\NewPlugin\\View_Categories.xaml",
+              "ToolTip": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\View_Categories.xaml",
+              "RelativeToolTip": "VIS\\NewPlugin\\View_Categories.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-22T07:31:31.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NewPlugin.cs",
+              "DocumentMoniker": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\NewPlugin.cs",
+              "RelativeDocumentMoniker": "VIS\\NewPlugin\\NewPlugin.cs",
+              "ToolTip": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\NewPlugin.cs",
+              "RelativeToolTip": "VIS\\NewPlugin\\NewPlugin.cs",
+              "ViewState": "AgIAAMUDAAAAAAAAAAAAANgDAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-24T07:32:49.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "View_parametersgroup.xaml",
+              "DocumentMoniker": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\View_parametersgroup.xaml",
+              "RelativeDocumentMoniker": "VIS\\NewPlugin\\View_parametersgroup.xaml",
+              "ToolTip": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\View_parametersgroup.xaml",
+              "RelativeToolTip": "VIS\\NewPlugin\\View_parametersgroup.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-06-11T10:05:51.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "View_Categories.xaml.cs",
+              "DocumentMoniker": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\View_Categories.xaml.cs",
+              "RelativeDocumentMoniker": "VIS\\NewPlugin\\View_Categories.xaml.cs",
+              "ToolTip": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\View_Categories.xaml.cs",
+              "RelativeToolTip": "VIS\\NewPlugin\\View_Categories.xaml.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAuwI0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T08:29:39.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GroupSheets.cs",
+              "DocumentMoniker": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\GroupSheets.cs",
+              "RelativeDocumentMoniker": "VIS\\NewPlugin\\GroupSheets.cs",
+              "ToolTip": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\GroupSheets.cs",
+              "RelativeToolTip": "VIS\\NewPlugin\\GroupSheets.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwCUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T14:51:01.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainView.xaml",
+              "DocumentMoniker": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\MainView.xaml",
+              "RelativeDocumentMoniker": "VIS\\NewPlugin\\MainView.xaml",
+              "ToolTip": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\MainView.xaml",
+              "RelativeToolTip": "VIS\\NewPlugin\\MainView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-22T07:14:43.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "View_parametersgroup.xaml.cs",
+              "DocumentMoniker": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\View_parametersgroup.xaml.cs",
+              "RelativeDocumentMoniker": "VIS\\NewPlugin\\View_parametersgroup.xaml.cs",
+              "ToolTip": "C:\\Plugin_Revit_C#\\VIS\\VIS\\NewPlugin\\View_parametersgroup.xaml.cs",
+              "RelativeToolTip": "VIS\\NewPlugin\\View_parametersgroup.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-11T10:07:58.757Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

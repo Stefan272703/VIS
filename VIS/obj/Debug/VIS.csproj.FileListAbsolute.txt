@@ -1,0 +1,238 @@
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\VIS.dll.config
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\VIS.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\VIS.pdb
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\EPPlus.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\EPPlus.Interfaces.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\EPPlus.System.Drawing.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\ExcelNumberFormat.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\Irony.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\RBush.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\RevitAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\RevitAPIUI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\SixLabors.Fonts.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\System.Buffers.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\System.Drawing.Common.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\System.IO.Packaging.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\System.Memory.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\System.Numerics.Vectors.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\System.Security.Cryptography.Xml.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\XLParser.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\AdpSDKCSharpWrapper.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\AdskRcManaged.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\RevitAPIFoundation.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\RevitDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\RevitDBCoreAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\PersistenceDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\UtilityAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\APIDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\GraphicsAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\ElementGroupDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\EssentialsDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\GeomUtilAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\FamilyDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\DetailDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\CurtainGridFamilyDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\ArrayElemsDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\EnergyAnalysisDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\BuildingSystemsDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\HostObjDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\RoomAreaPlanDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\SiteDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\SculptingDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\StructuralDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\InterfaceAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\InterfaceUtilAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\RebarDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\StructuralAnalysisDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\MassingDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\AssemblyDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\DPartDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\NumberingDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\PointCloudAccessAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\StairRampDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\AnalysisAppsDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\MaterialDBAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\IntfATFAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\TextEngineAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\DBManagedServices.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\AdWindows.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\RevitAddInUtility.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\APIInterop.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\UIFramework.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\AddInManager.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\RevitUIAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\BuildingSystemsUIAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\DesktopMFCAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\APIUIAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\RevitMFCAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\EssentialsUIAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\EnergyAnalysisUtilitiesAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\DetailUIAPI.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\UIFrameworkServices.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\Autodesk.UI.Windows.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\Autodesk.UI.Themes.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\Xceed.Wpf.AvalonDock.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\CompositionServices.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\RevitAPI.xml
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\RevitAPIUI.xml
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\System.Drawing.Common.pdb
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\RevitAddInUtility.xml
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\cs-CZ\AdWindows.resources.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\de-DE\AdWindows.resources.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\en-GB\AdWindows.resources.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\en-US\AdWindows.resources.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\es-ES\AdWindows.resources.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\fr-FR\AdWindows.resources.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\it-IT\AdWindows.resources.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\ja-JP\AdWindows.resources.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\ko-KR\AdWindows.resources.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\pl-PL\AdWindows.resources.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\pt-BR\AdWindows.resources.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\ru-RU\AdWindows.resources.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\zh-CN\AdWindows.resources.dll
+C:\Plugin_Revit_C#\VIS\VIS\bin\Debug\zh-TW\AdWindows.resources.dll
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\VIS.csproj.AssemblyReference.cache
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\DuctExporter\MainView(DuctParameterExporter).g.cs
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\NewPlugin\MainView(VIewsAndSpec).g.cs
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\VIS_MarkupCompile.cache
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\VIS_MarkupCompile.lref
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\DuctExporter\MainView(DuctParameterExporter).baml
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\NewPlugin\MainView(VIewsAndSpec).baml
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\VIS.g.resources
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\VIS.csproj.CoreCompileInputs.cache
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\VIS.csproj.Up2Date
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\VIS.dll
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\VIS.pdb
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\NewPlugin\MainView.g.cs
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\NewPlugin\View_Categories.g.cs
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\NewPlugin\View_Classifiers.g.cs
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\NewPlugin\MainView.baml
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\NewPlugin\View_Categories.baml
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\NewPlugin\View_Classifiers.baml
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\NewPlugin\View_parametersgroup.g.cs
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\NewPlugin\View_parametersgroup.baml
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\VIS.dll.config
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\VIS.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\VIS.pdb
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\EPPlus.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\EPPlus.Interfaces.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\EPPlus.System.Drawing.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\ExcelNumberFormat.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\Irony.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\Microsoft.Bcl.HashCode.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\Microsoft.IO.RecyclableMemoryStream.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\RBush.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\SixLabors.Fonts.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\System.Buffers.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\System.ComponentModel.Annotations.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\System.Drawing.Common.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\System.Drawing.Common.pdb
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\System.IO.Packaging.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\System.Memory.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\System.Security.Cryptography.Xml.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\XLParser.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\AdpSDKCSharpWrapper.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\AdskRcManaged.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\RevitAPIFoundation.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\RevitDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\RevitDBCoreAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\PersistenceDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\UtilityAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\APIDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\GraphicsAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\ElementGroupDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\EssentialsDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\GeomUtilAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\FamilyDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\DetailDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\CurtainGridFamilyDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\ArrayElemsDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\EnergyAnalysisDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\BuildingSystemsDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\HostObjDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\RoomAreaPlanDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\SiteDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\SculptingDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\StructuralDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\InterfaceAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\InterfaceUtilAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\RebarDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\StructuralAnalysisDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\MassingDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\AssemblyDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\DPartDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\NumberingDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\PointCloudAccessAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\StairRampDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\AnalysisAppsDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\MaterialDBAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\IntfATFAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\TextEngineAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\DBManagedServices.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\AdWindows.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\RevitAddInUtility.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\APIInterop.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\UIFramework.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\AddInManager.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\RevitUIAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\BuildingSystemsUIAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\DesktopMFCAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\APIUIAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\RevitMFCAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\EssentialsUIAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\EnergyAnalysisUtilitiesAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\DetailUIAPI.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\UIFrameworkServices.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\Autodesk.UI.Windows.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\Autodesk.UI.Themes.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\Xceed.Wpf.AvalonDock.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\CompositionServices.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\RevitAPI.xml
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\RevitAPIUI.xml
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\RevitAddInUtility.xml
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\cs-CZ\AdWindows.resources.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\de-DE\AdWindows.resources.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\en-GB\AdWindows.resources.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\en-US\AdWindows.resources.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\es-ES\AdWindows.resources.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\fr-FR\AdWindows.resources.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\it-IT\AdWindows.resources.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\ja-JP\AdWindows.resources.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\ko-KR\AdWindows.resources.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\pl-PL\AdWindows.resources.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\pt-BR\AdWindows.resources.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\ru-RU\AdWindows.resources.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\zh-CN\AdWindows.resources.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\bin\Debug\zh-TW\AdWindows.resources.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\VIS.csproj.AssemblyReference.cache
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\DuctExporter\MainView(DuctParameterExporter).g.cs
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\NewPlugin\MainView(VIewsAndSpec).g.cs
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\NewPlugin\MainView.g.cs
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\NewPlugin\View_Categories.g.cs
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\NewPlugin\View_Classifiers.g.cs
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\NewPlugin\View_parametersgroup.g.cs
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\VIS_MarkupCompile.cache
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\VIS_MarkupCompile.lref
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\DuctExporter\MainView(DuctParameterExporter).baml
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\NewPlugin\MainView(VIewsAndSpec).baml
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\NewPlugin\MainView.baml
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\NewPlugin\View_Categories.baml
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\NewPlugin\View_Classifiers.baml
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\NewPlugin\View_parametersgroup.baml
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\VIS.g.resources
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\VIS.csproj.CoreCompileInputs.cache
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\VIS.csproj.Up2Date
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\VIS.dll
+C:\Users\spetrovskiy\Desktop\тесты Ревит\VIS\VIS\obj\Debug\VIS.pdb
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\NewPlugin\MainView_Specs.g.cs
+C:\Plugin_Revit_C#\VIS\VIS\obj\Debug\NewPlugin\MainView_Specs.baml
